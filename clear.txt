@@ -1,0 +1,6 @@
+To clear history in WINDOWS
+
+Clear-History
+Remove-Item (Get-PSReadLineOption).HistorySavePath -Force -ErrorAction SilentlyContinue
+Set-PSReadLineOption -HistorySaveStyle SaveNothing
+[Microsoft.PowerShell.PSConsoleReadLine]::ClearHistory()

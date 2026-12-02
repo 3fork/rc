@@ -1,0 +1,22 @@
+Open PowerShell as Administrator
+
+Press Windows key
+Search:powershell
+
+Right click → Run as administrator
+
+
+
+/////Run this command in Powershell/////////////
+dism /online /Enable-Feature /FeatureName:TelnetClient
+
+
+Wait until:
+The operation completed successfully.
+
+
+Restart Powershell
+
+
+///////Then run this command/////////
+telnet 172.16.28.50 6200
